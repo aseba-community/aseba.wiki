@@ -1,5 +1,7 @@
 This page lists the translations that require update for the 1.6.x releases.
 
+If you wish to contribute, please read the [localization guide](https://github.com/aseba-community/aseba/blob/master/localization.md).
+
 Note that only French, German and Italian are release blockers.
 
 ## Studio
