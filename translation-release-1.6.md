@@ -8,7 +8,6 @@ Note that only French, German and Italian are release blockers.
 
 - [https://raw.githubusercontent.com/aseba-community/aseba/master/clients/studio/asebastudio_de.ts](https://raw.githubusercontent.com/aseba-community/aseba/master/clients/studio/asebastudio_de.ts)
 - [https://raw.githubusercontent.com/aseba-community/aseba/master/clients/studio/asebastudio_el.ts](https://raw.githubusercontent.com/aseba-community/aseba/master/clients/studio/asebastudio_el.ts)
-- [https://raw.githubusercontent.com/aseba-community/aseba/master/clients/studio/asebastudio_es.ts](https://raw.githubusercontent.com/aseba-community/aseba/master/clients/studio/asebastudio_es.ts)
 - [https://raw.githubusercontent.com/aseba-community/aseba/master/clients/studio/asebastudio_ja.ts](https://raw.githubusercontent.com/aseba-community/aseba/master/clients/studio/asebastudio_ja.ts)
 - [https://raw.githubusercontent.com/aseba-community/aseba/master/clients/studio/asebastudio_zh.ts](https://raw.githubusercontent.com/aseba-community/aseba/master/clients/studio/asebastudio_zh.ts)
 
@@ -26,7 +25,6 @@ Note that only French, German and Italian are release blockers.
 
 - [https://raw.githubusercontent.com/aseba-community/aseba/master/clients/thymiownetconfig/thymiownetconfig_de.ts](https://raw.githubusercontent.com/aseba-community/aseba/master/clients/thymiownetconfig/thymiownetconfig_de.ts)
 - [https://raw.githubusercontent.com/aseba-community/aseba/master/clients/thymiownetconfig/thymiownetconfig_el.ts](https://raw.githubusercontent.com/aseba-community/aseba/master/clients/thymiownetconfig/thymiownetconfig_el.ts)
-- [https://raw.githubusercontent.com/aseba-community/aseba/master/clients/thymiownetconfig/thymiownetconfig_es.ts](https://raw.githubusercontent.com/aseba-community/aseba/master/clients/thymiownetconfig/thymiownetconfig_es.ts)
 - [https://raw.githubusercontent.com/aseba-community/aseba/master/clients/thymiownetconfig/thymiownetconfig_ja.ts](https://raw.githubusercontent.com/aseba-community/aseba/master/clients/thymiownetconfig/thymiownetconfig_ja.ts)
 - [https://raw.githubusercontent.com/aseba-community/aseba/master/clients/thymiownetconfig/thymiownetconfig_zh.ts](https://raw.githubusercontent.com/aseba-community/aseba/master/clients/thymiownetconfig/thymiownetconfig_zh.ts)
 
@@ -34,7 +32,6 @@ Note that only French, German and Italian are release blockers.
 
 - [https://raw.githubusercontent.com/aseba-community/aseba/master/common/about/qtabout_de.ts](https://raw.githubusercontent.com/aseba-community/aseba/master/common/about/qtabout_de.ts)
 - [https://raw.githubusercontent.com/aseba-community/aseba/master/common/about/qtabout_el.ts](https://raw.githubusercontent.com/aseba-community/aseba/master/common/about/qtabout_el.ts)
-- [https://raw.githubusercontent.com/aseba-community/aseba/master/common/about/qtabout_es.ts](https://raw.githubusercontent.com/aseba-community/aseba/master/common/about/qtabout_es.ts)
 - [https://raw.githubusercontent.com/aseba-community/aseba/master/common/about/qtabout_ja.ts](https://raw.githubusercontent.com/aseba-community/aseba/master/common/about/qtabout_ja.ts)
 - [https://raw.githubusercontent.com/aseba-community/aseba/master/common/about/qtabout_zh.ts](https://raw.githubusercontent.com/aseba-community/aseba/master/common/about/qtabout_zh.ts)
 
@@ -46,6 +43,5 @@ Note that only French, German and Italian are release blockers.
 
 - [https://raw.githubusercontent.com/aseba-community/aseba/master/targets/playground/asebaplayground_de.ts](https://raw.githubusercontent.com/aseba-community/aseba/master/targets/playground/asebaplayground_de.ts)
 - [https://raw.githubusercontent.com/aseba-community/aseba/master/targets/playground/asebaplayground_el.ts](https://raw.githubusercontent.com/aseba-community/aseba/master/targets/playground/asebaplayground_el.ts)
-- [https://raw.githubusercontent.com/aseba-community/aseba/master/targets/playground/asebaplayground_es.ts](https://raw.githubusercontent.com/aseba-community/aseba/master/targets/playground/asebaplayground_es.ts)
 - [https://raw.githubusercontent.com/aseba-community/aseba/master/targets/playground/asebaplayground_ja.ts](https://raw.githubusercontent.com/aseba-community/aseba/master/targets/playground/asebaplayground_ja.ts)
 - [https://raw.githubusercontent.com/aseba-community/aseba/master/targets/playground/asebaplayground_zh.ts](https://raw.githubusercontent.com/aseba-community/aseba/master/targets/playground/asebaplayground_zh.ts)
