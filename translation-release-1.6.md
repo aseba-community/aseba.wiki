@@ -9,7 +9,6 @@ Note that only French, German and Italian are release blockers.
 - [https://raw.githubusercontent.com/aseba-community/aseba/master/clients/studio/asebastudio_de.ts](https://raw.githubusercontent.com/aseba-community/aseba/master/clients/studio/asebastudio_de.ts)
 - [https://raw.githubusercontent.com/aseba-community/aseba/master/clients/studio/asebastudio_el.ts](https://raw.githubusercontent.com/aseba-community/aseba/master/clients/studio/asebastudio_el.ts)
 - [https://raw.githubusercontent.com/aseba-community/aseba/master/clients/studio/asebastudio_ja.ts](https://raw.githubusercontent.com/aseba-community/aseba/master/clients/studio/asebastudio_ja.ts)
-- [https://raw.githubusercontent.com/aseba-community/aseba/master/clients/studio/asebastudio_zh.ts](https://raw.githubusercontent.com/aseba-community/aseba/master/clients/studio/asebastudio_zh.ts)
 
 ## Compiler
 
