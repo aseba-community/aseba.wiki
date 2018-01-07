@@ -31,7 +31,6 @@ Note that only French, German and Italian are release blockers.
 - [https://raw.githubusercontent.com/aseba-community/aseba/master/common/about/qtabout_de.ts](https://raw.githubusercontent.com/aseba-community/aseba/master/common/about/qtabout_de.ts)
 - [https://raw.githubusercontent.com/aseba-community/aseba/master/common/about/qtabout_el.ts](https://raw.githubusercontent.com/aseba-community/aseba/master/common/about/qtabout_el.ts)
 - [https://raw.githubusercontent.com/aseba-community/aseba/master/common/about/qtabout_ja.ts](https://raw.githubusercontent.com/aseba-community/aseba/master/common/about/qtabout_ja.ts)
-- [https://raw.githubusercontent.com/aseba-community/aseba/master/common/about/qtabout_zh.ts](https://raw.githubusercontent.com/aseba-community/aseba/master/common/about/qtabout_zh.ts)
 
 
 ## Playground
