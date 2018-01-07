@@ -24,7 +24,6 @@ Note that only French, German and Italian are release blockers.
 - [https://raw.githubusercontent.com/aseba-community/aseba/master/clients/thymiownetconfig/thymiownetconfig_de.ts](https://raw.githubusercontent.com/aseba-community/aseba/master/clients/thymiownetconfig/thymiownetconfig_de.ts)
 - [https://raw.githubusercontent.com/aseba-community/aseba/master/clients/thymiownetconfig/thymiownetconfig_el.ts](https://raw.githubusercontent.com/aseba-community/aseba/master/clients/thymiownetconfig/thymiownetconfig_el.ts)
 - [https://raw.githubusercontent.com/aseba-community/aseba/master/clients/thymiownetconfig/thymiownetconfig_ja.ts](https://raw.githubusercontent.com/aseba-community/aseba/master/clients/thymiownetconfig/thymiownetconfig_ja.ts)
-- [https://raw.githubusercontent.com/aseba-community/aseba/master/clients/thymiownetconfig/thymiownetconfig_zh.ts](https://raw.githubusercontent.com/aseba-community/aseba/master/clients/thymiownetconfig/thymiownetconfig_zh.ts)
 
 ## About box
 
