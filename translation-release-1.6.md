@@ -39,4 +39,3 @@ Note that only French, German and Italian are release blockers.
 - [https://raw.githubusercontent.com/aseba-community/aseba/master/targets/playground/asebaplayground_de.ts](https://raw.githubusercontent.com/aseba-community/aseba/master/targets/playground/asebaplayground_de.ts)
 - [https://raw.githubusercontent.com/aseba-community/aseba/master/targets/playground/asebaplayground_el.ts](https://raw.githubusercontent.com/aseba-community/aseba/master/targets/playground/asebaplayground_el.ts)
 - [https://raw.githubusercontent.com/aseba-community/aseba/master/targets/playground/asebaplayground_ja.ts](https://raw.githubusercontent.com/aseba-community/aseba/master/targets/playground/asebaplayground_ja.ts)
-- [https://raw.githubusercontent.com/aseba-community/aseba/master/targets/playground/asebaplayground_zh.ts](https://raw.githubusercontent.com/aseba-community/aseba/master/targets/playground/asebaplayground_zh.ts)
