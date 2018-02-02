@@ -16,4 +16,4 @@ This release is the result of a collaborative work led by Dr. Magnenat of GTC, w
 
 We propose to change the first sentence to [The partner] is happy to announce the immediate [release of the Aseba software version 1.6](https://www.thymio.org/en:releasenotes1-6).
 
-The rest shall remains untouched. Partners can add description of themselves afterwards.
+The rest shall remains unmodified. Partners can add description of themselves afterwards.
