@@ -1,3 +1,5 @@
+[[images/playground-screenshot-1.6.png|Playground Screenshot]]
+
 ## Draft example for the maintainer (ETH employee)
 
 The [ETH Zurich](https://www.ethz.ch/en.html) [Game Technology Center](http://www.gtc.inf.ethz.ch/) is happy to announce the immediate [release of the Aseba software version 1.6](https://www.thymio.org/en:releasenotes1-6).
