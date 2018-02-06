@@ -7,7 +7,7 @@ The [ETH Zurich](https://www.ethz.ch/en.html) [Game Technology Center](http://ww
 [Aseba](http://aseba.io) ([http://aseba.io](http://aseba.io)) is an open-source software framework that allows beginners to program robots easily and efficiently.
 It is the core software technology on which the [Thymio®](http://thymio.org) educational robot is built.
 Aseba includes an interactive programming environment, a text programming language, and a visual programming language for the Thymio® robot.
-Aseba was originally created by Dr. [Stéphane Magnenat](http://stephane.magnenat.net) during his PhD at the [Mobots group](http://mobots.epfl.ch/) at [EPFL](https://www.epfl.ch/), and further developed at ETH Zurich with contributions from [Inria](https://www.inria.fr/en/), EPFL, [Mobsya association](www.mobsya.org/en/), and other individuals.
+Aseba was originally created by Dr. [Stéphane Magnenat](http://stephane.magnenat.net) during his PhD at the [Mobots group](http://mobots.epfl.ch/) at [EPFL](https://www.epfl.ch/), and further developed at ETH Zurich with contributions from [Inria](https://www.inria.fr/en/), EPFL, [Mobsya association](http://www.mobsya.org/), and other individuals.
 The complete list of authors is [available online](https://github.com/aseba-community/aseba/blob/master/authors.txt).
 
 The highlight of this new release is a robot simulator featuring several robots including a virtual Thymio®, allowing children to start learning robotics and programming even when no robot is available.
